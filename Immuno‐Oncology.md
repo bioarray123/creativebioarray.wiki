@@ -1,0 +1,3 @@
+Tumor immunology is a science that uses the theory and methods of [immunology](https://www.histobiolab.com/immuno-oncology-services.html) to study the antigenicity of tumors, the relationship between the body's immune function and tumors, the body's immune response to tumors and its anti-tumor immune mechanism, tumor immunodiagnosis and immune prevention and treatment.
+
+At present, the diagnosis basis of tumors is divided into 5 levels, clinical diagnosis, imaging and tumor marker diagnosis, surgical exploration and endoscopy diagnosis, cytopathological diagnosis, histopathological diagnosis, the reliability of which increases in order. Histopathological diagnosis is the most ideal and reliable diagnosis basis and the gold standard for diagnosing cancer.
