@@ -1,0 +1,2 @@
+[Gene overexpression](https://cell.creative-bioarray.com/gene-overexpression-cell-line-construction-service.html) has profound significance for the research of certain biological protein production and gene function. Overexpression cell lines have been widely used in biological research, such as protein engineering, recombinant antibody development, and drug discovery. GOI (gene of interest) will be integrated into the host cell after transduction, and will be permanently passed on to and expressed in the next generation of cells.
+
