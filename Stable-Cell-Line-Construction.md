@@ -1,0 +1,2 @@
+Creative Bioarray has many years of experience in [stable cell line construction](https://cell.creative-bioarray.com/stable-cell-line-construction-service.html) services. Our gene-editing platform can successfully achieve gene knockout, knock-in, low expression, overexpression, silencing and other operations. Use the most cutting-edge technology and equipment to provide you with solutions for genetically modified stable cell lines. We have established a mature agreement and can provide you with edited stable cell lines according to your requirements.
+
